@@ -7,6 +7,7 @@
 [![Status: Complete](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Module](https://img.shields.io/badge/CM3015-Machine%20Learning%20%26%20Neural%20Networks-7c3aed?style=for-the-badge)]()
+[![Assessment](https://img.shields.io/badge/Assessment-Midterm-7c3aed?style=for-the-badge)]()
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)]()
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)]()
@@ -204,5 +205,6 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 <br/>
-<sub>Built for <b>CM3015 Machine Learning and Neural Networks</b> · BSc Computer Science, University of London</sub>
+<sub>Built for <b>CM3015 Machine Learning and Neural Networks</b> (midterm) · BSc Computer Science, University of London</sub><br/>
+<sub>The final for this module → <a href="https://github.com/naveenlabs/Network-Intrusion-Detection-Deep-Learning">Network Intrusion Detection</a></sub>
 </div>
